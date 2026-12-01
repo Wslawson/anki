@@ -1,6 +1,6 @@
 # AnkiDecks
 
-A collection of importable Anki flashcard decks for professional and educational study.
+Storage and versioning for Anki flashcard files.
 
 ## Decks
 
